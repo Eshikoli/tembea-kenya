@@ -1,0 +1,67 @@
+#nav ul{
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    background-color: aqua;
+    padding: 1%;
+    text-transform: capitalize;
+}
+#nav a{
+    text-decoration: none;
+     color: blue;
+
+}
+#home{
+    background-image:linear-gradient(rgba(0, 0, 0, 0.468),rgba(0, 0, 0, 0.509),rgba(0, 0, 0, 0.509)),url("https://www.pexels.com/photo/woman-standing-on-green-grass-field-2343011/");
+    height: 80vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin: 0%;
+    color: aqua;
+    text-align: center;
+    font-family: sans-serif;
+}
+#home h1{
+    padding-top: 10%;
+}
+#about{
+    display: flex;
+}
+.one{
+    width: 50vw;
+    padding: 5%;
+    font-family: sans-serif;
+
+}
+.two{
+    width: 80vw;
+    padding: 2%;
+    
+}
+.two img{
+    width: 80%;
+    border-radius: -25% 0 25% 0;
+    height: 80vw;
+}
+#tour-packages img{
+    width: 25vw;
+    height: 200px;
+    padding: 5%;
+}
+#package{
+    font-family: sans-serif;
+    text-align: center;
+    display: flex;
+
+}
+.package{
+    padding: 1%;
+    border: #000 1px dashed;
+    margin: 5px;
+    
+}
+#galary img{
+    width: 90vw;
+    height: 400px;
+    padding: 5%;
+}
